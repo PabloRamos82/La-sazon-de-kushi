@@ -1,15 +1,15 @@
 /* EDITA ESTE ARCHIVO PARA ACTUALIZAR TU SITIO. No necesitas modificar app.js. */
 window.RESTAURANT = {
   name: 'El Sazón de la Kushi',
-  whatsapp: '', // Ejemplo: 529611234567 (código de país + número, sin + ni espacios)
-  phone: 'Agrega aquí tu teléfono',
-  address: 'Agrega aquí la dirección del restaurante',
-  mapsUrl: '', // Pega aquí el enlace para llegar en Google Maps
-  hours: 'Agrega aquí tus horarios de atención',
+  whatsapp: '529618520667', // Ejemplo: 529611234567 (código de país + número, sin + ni espacios)
+  phone: '529618520667',
+  address: 'Col. Potinaspak, Tuxtla Gutiérrez, Chiapas',
+  mapsUrl: 'https://maps.app.goo.gl/PynxSseyugJLqpQ98', // Pega aquí el enlace para llegar en Google Maps
+  hours: '04:00PM - 11:00 PM',
   socials: [
-    { name: 'Instagram', url: '' },
-    { name: 'Facebook', url: '' },
-    { name: 'TikTok', url: '' }
+    { name: 'Instagram', url: 'https://www.instagram.com/cocoarely?evlk=dTllMngwMTEzaW9w' },
+    { name: 'Facebook', url: 'https://www.facebook.com/share/p/1F11PT2kTG/' },
+    { name: 'TikTok', url: 'https://www.tiktok.com/@cocoarely7?_r=1&_t=ZS-9CUUSaeGTsA' }
   ],
   menus: {
     cenas: {
@@ -50,9 +50,9 @@ window.RESTAURANT = {
   },
   /* Sustituye estos ejemplos por opiniones reales antes de publicar. */
   testimonials: [
-    { name: 'Cliente', quote: 'Aquí irá la opinión real de uno de tus clientes.', rating: 5, label: 'Opinión de ejemplo' },
-    { name: 'Cliente', quote: 'Comparte lo que más disfrutan tus clientes de la comida y el servicio.', rating: 5, label: 'Opinión de ejemplo' },
-    { name: 'Cliente', quote: 'Agrega aquí una reseña auténtica de tu restaurante.', rating: 5, label: 'Opinión de ejemplo' }
+    { name: 'Sofía Lagunes', quote: 'Me encanta su comida, siempre que regreso a Chiapas pido sus hamburguesas.', rating: 5, label: 'Opinión de ejemplo' },
+    { name: 'Antony Rodriguez', quote: 'Excelente comida, excelentes precios, riquisimo todo super recomendable', rating: 5, label: 'Opinión de ejemplo' },
+    { name: 'Cintia Martinez', quote: 'Comida super sabrosa, precios accesibles, les recomiendo pedir los aguachiles.', rating: 5, label: 'Opinión de ejemplo' }
   ],
   /* Cambia las imágenes por tus fotos. Para videos agrega { type:'video', src:'assets/videos/mi-video.mp4', poster:'assets/images/portada.jpg' }. */
   gallery: [
