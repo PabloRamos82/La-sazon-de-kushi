@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17120f"><meta name="description" content="El Sazón de la Kushi: cenas y mariscos preparados con mucho sabor. Explora nuestro menú y haz tu pedido.">
+  <title>El Sazón de la Kushi | Cenas & Mariscos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-dinner">
+  <div class="announcement"><span class="dot"></span> HECHO CON SAZÓN, SERVIDO CON CARIÑO <span class="announcement-line"></span> CENAS · MARISCOS</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="El Sazón de la Kushi, inicio"><img src="assets/images/logo-original.webp" alt="Logotipo El Sazón de la Kushi"><span>EL SAZÓN <i>DE LA KUSHI</i></span></a>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav"><a href="#menu">Menú</a><a href="#favoritos">Favoritos</a><a href="#galeria">Galería</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></nav>
+    <a class="header-order" href="#contacto">Pedir ahora <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-grain"></div><div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> UNA EXPERIENCIA CON MUCHO SABOR</p>
+        <h1>El antojo<br>tiene <em>nombre.</em></h1>
+        <p class="hero-text">De una cena irresistible a los sabores frescos del mar. Encuentra tu favorito y déjate consentir.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#menu">Descubrir el menú <span>↓</span></a><a class="text-link" href="#favoritos">Conoce nuestros favoritos <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-star">✳</span><span>BUEN SABOR<br><b>EN CADA BOCADO</b></span></div>
+      </div>
+      <div class="hero-visual reveal"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-photo-wrap"><img id="heroPhoto" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=88" alt="Hamburguesa gourmet con queso y vegetales"></div><div class="hero-sticker"><span>EL SABOR</span><b>QUE<br>ENAMORA</b><i>✳</i></div><div class="hero-caption">FRESCO · CASERO · DELICIOSO</div></div>
+      <div class="hero-bottom"><span>01 / 02</span><span>DESLIZA PARA DESCUBRIR</span><span>CHIAPAS, MÉXICO</span></div>
+    </section>
+
+    <section class="intro section-pad"><div class="section-kicker">NUESTRA ESENCIA</div><div class="intro-grid"><h2>Dos maneras<br>de disfrutar.<br><em>Un mismo sazón.</em></h2><p>Preparamos cada platillo pensando en ese momento en el que el primer bocado lo dice todo. Elige entre nuestras cenas llenas de antojo o los sabores irresistibles de nuestros mariscos.</p></div></section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading"><div><div class="section-kicker">ELIGE TU EXPERIENCIA</div><h2>¿Qué se te <em>antoja hoy?</em></h2></div><p>Dos menús, muchas razones<br>para volver.</p></div>
+      <div class="menu-switch" role="tablist" aria-label="Seleccionar menú"><button class="menu-tab active" data-menu="cenas" role="tab" aria-selected="true"><span class="tab-icon">✳</span><span><small>MENÚ 01</small><b>Cenas</b></span><span class="tab-arrow">↗</span></button><button class="menu-tab" data-menu="mariscos" role="tab" aria-selected="false"><span class="tab-icon">〰</span><span><small>MENÚ 02</small><b>Mariscos</b></span><span class="tab-arrow">↗</span></button></div>
+      <div class="menu-intro" id="menuIntro"><div><span class="menu-label">PARA DISFRUTAR SIN PRISA</span><h3 id="menuTitle">Cenas que se antojan.</h3></div><p id="menuDescription">Clásicos llenos de sabor, preparados para convertir cualquier noche en una buena ocasión.</p></div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <div class="menu-footer"><span id="menuCount">9 DELICIAS PARA ELEGIR</span><a href="#contacto" class="text-link">¿Listo para pedir? <span>↗</span></a></div>
+      <details class="original-menu"><summary>Ver fotografía de mi menú original</summary><div class="original-menu-images"><figure><img src="assets/images/menu-cenas-original.webp" alt="Menú original de cenas"><figcaption>Menú de cenas proporcionado</figcaption></figure><figure><img src="assets/images/menu-mariscos-original.webp" alt="Menú original de mariscos"><figcaption>Menú de mariscos proporcionado</figcaption></figure></div></details>
+    </section>
+
+    <section class="favorites-section section-pad" id="favoritos"><div class="section-heading light-heading"><div><div class="section-kicker">LOS MÁS PEDIDOS</div><h2>Favoritos que<br><em>nunca fallan.</em></h2></div><p>Hay sabores que se vuelven<br>parte de la casa.</p></div><div class="favorites-grid" id="favoritesGrid"></div></section>
+
+    <section class="gallery-section section-pad" id="galeria"><div class="section-heading"><div><div class="section-kicker">UNA MIRADA A NUESTRA COCINA</div><h2>Se disfruta con<br><em>todos los sentidos.</em></h2></div><p>Un vistazo a lo que preparamos<br>con mucho cariño.</p></div><div class="gallery-grid" id="galleryGrid"></div><p class="gallery-hint">Estas imágenes son de muestra. Sustitúyelas por fotografías reales del restaurante en <code>js/data.js</code>.</p></section>
+
+    <section class="testimonials section-pad" id="opiniones"><div class="section-kicker">PALABRAS QUE NOS MOTIVAN</div><div class="testimonial-head"><h2>El mejor ingrediente<br>es <em>tu opinión.</em></h2><div class="quote-mark">“</div></div><div class="testimonial-grid" id="testimonialGrid"></div><p class="demo-note">Opiniones de demostración: reemplázalas por comentarios auténticos de tus clientes antes de publicar.</p></section>
+
+    <section class="cta-band"><div class="cta-symbol">✳</div><div><p class="section-kicker">HOY SE COME RICO</p><h2>Tu próximo antojo<br>está a un <em>mensaje.</em></h2></div><a class="btn btn-light" href="#contacto">Vamos a pedir <span>↗</span></a></section>
+
+    <section class="contact-section section-pad" id="contacto"><div class="contact-copy"><div class="section-kicker">AQUÍ TE ESPERAMOS</div><h2>Hablemos de<br><em>algo delicioso.</em></h2><p>Escríbenos para consultar disponibilidad, hacer tu pedido o conocer más sobre nuestros platillos.</p><a class="btn btn-primary whatsapp-link" href="#" target="_blank" rel="noopener">Pedir por WhatsApp <span>↗</span></a></div><div class="contact-details"><div class="contact-item"><span>01 / ENCUÉNTRANOS</span><b id="addressText">Agrega aquí la dirección del restaurante</b><a id="mapLink" href="#" target="_blank" rel="noopener">Ver ubicación en Google Maps ↗</a></div><div class="contact-item"><span>02 / SÍGUENOS</span><div class="social-links" id="socialLinks"></div></div><div class="contact-item"><span>03 / HORARIOS</span><b id="hoursText">Agrega aquí tus horarios de atención</b></div><div class="contact-item"><span>04 / CONTACTO</span><b id="phoneText">Agrega aquí tu teléfono</b></div></div></section>
+  </main>
+  <footer class="footer"><a class="footer-brand" href="#top">EL SAZÓN <i>DE LA KUSHI</i></a><span>HECHO CON SAZÓN EN CHIAPAS.</span><a href="#top">VOLVER ARRIBA ↑</a><small>© <span id="year"></span> El Sazón de la Kushi. Todos los derechos reservados.</small></footer>
+  <a class="floating-whatsapp whatsapp-link" href="#" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">✆</a>
+  <script src="js/data.js"></script><script src="js/app.js"></script>
+</body></html>
