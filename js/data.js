@@ -50,9 +50,9 @@ window.RESTAURANT = {
   },
   /* Sustituye estos ejemplos por opiniones reales antes de publicar. */
   testimonials: [
-    { name: 'Sofía Lagunes', quote: 'Me encanta su comida, siempre que regreso a Chiapas pido sus hamburguesas.', rating: 5, label: 'Opinión de ejemplo' },
-    { name: 'Antony Rodriguez', quote: 'Excelente comida, excelentes precios, riquisimo todo super recomendable', rating: 5, label: 'Opinión de ejemplo' },
-    { name: 'Cintia Martinez', quote: 'Comida super sabrosa, precios accesibles, les recomiendo pedir los aguachiles.', rating: 5, label: 'Opinión de ejemplo' }
+    { name: 'Sofía Lagunes', quote: 'Me encanta su comida, siempre que regreso a Chiapas pido sus hamburguesas.', rating: 5, label: 'Cliente satisfecho' },
+    { name: 'Antony Rodriguez', quote: 'Excelente comida, excelentes precios, riquisimo todo super recomendable', rating: 5, label: 'Cliente feliz' },
+    { name: 'Cintia Martinez', quote: 'Comida super sabrosa, precios accesibles, les recomiendo pedir los aguachiles.', rating: 5, label: 'Cliente frecuente' }
   ],
   /* Cambia las imágenes por tus fotos. Para videos agrega { type:'video', src:'assets/videos/mi-video.mp4', poster:'assets/images/portada.jpg' }. */
   gallery: [
