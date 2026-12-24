@@ -8,7 +8,7 @@ window.RESTAURANT = {
   hours: '04:00PM - 11:00 PM',
   socials: [
     { name: 'Instagram', url: 'https://www.instagram.com/cocoarely?evlk=dTllMngwMTEzaW9w' },
-    { name: 'Facebook', url: 'https://www.facebook.com/share/p/1F11PT2kTG/' },
+    { name: 'Facebook', url: 'https://www.facebook.com/share/1Kxj2SttQH/' },
     { name: 'TikTok', url: 'https://www.tiktok.com/@cocoarely7?_r=1&_t=ZS-9CUUSaeGTsA' }
   ],
   menus: {
